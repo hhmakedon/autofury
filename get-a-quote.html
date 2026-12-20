@@ -1,100 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Get a Free Quote - Auto Fury LLC</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Request a free nationwide vehicle shipping quote from Auto Fury LLC.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Vehicle Shipping Quote | Auto Fury LLC</title>
+  <meta name="description" content="Request a free, all-inclusive quote for nationwide open or enclosed vehicle transport.">
+  <meta name="theme-color" content="#0e0f11">
+  <link rel="canonical" href="https://www.autofuryllc.com/get-a-quote.html">
+  <link rel="icon" href="images/favicon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script defer src="site.js"></script>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="index.html">Auto Fury LLC</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="mainNavbar">
-      <ul class="navbar-nav ms-auto align-items-lg-center">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-        <li class="nav-item"><a class="nav-link" href="why-choose.html">Why Choose Us</a></li>
-        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
-        <li class="nav-item ms-lg-2"><a class="btn btn-warning" href="contact.html">Request a Quote</a></li>
-      </ul>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="index.html" aria-label="Auto Fury LLC home"><span>AUTO FURY</span><small>LLC</small></a>
+    <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="why-choose.html">Why Auto Fury</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+18477730062" aria-label="Call (847) 773-0062"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span>(847) 773-0062</span></a>
+      <a class="btn btn-gold" href="get-a-quote.html">Get a Quote</a>
     </div>
   </div>
-</nav>
-
-<main>
-  <section class="bg-dark text-white py-5">
-    <div class="container text-center">
-      <h1 class="fw-bold display-5">Get Your Free Vehicle Shipping Quote</h1>
-      <p class="fs-5">Tell us your route and vehicle details, and our team will send a custom quote.</p>
-      <a href="contact.html" class="btn btn-primary btn-lg px-4">Start Quote Request</a>
-    </div>
-  </section>
-
-  <section class="bg-light text-dark py-5">
-    <div class="container">
-      <h2 class="fw-bold mb-4 text-center">What Happens Next</h2>
-      <div class="row g-4">
-        <div class="col-12 col-md-4">
-          <div class="card shadow-sm h-100">
-            <div class="card-body">
-              <h3 class="fw-semibold fs-5">Fast Response</h3>
-              <p class="mb-0">Most quote requests are answered within 24 hours.</p>
-            </div>
-          </div>
+</header>
+<main id="main">
+<section class="page-hero camo-dark"><div class="container">
+  <a class="breadcrumb" href="index.html">Home</a>
+  <h1>Get your all-in price</h1><p class="lead">Share your route and vehicle details. We usually email your free quote within 24 hours.</p>
+</div></section>
+<section class="section light">
+  <div class="container quote-grid">
+    <form class="card card-camo quote-form" id="quote-form" method="post" action="https://formsubmit.co/quotes@autofuryllc.com">
+      <input type="hidden" name="_subject" value="New vehicle transport quote - Auto Fury LLC">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_next" value="https://www.autofuryllc.com/thank-you.html">
+      <div class="honeypot" aria-hidden="true"><label>Leave this field empty<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <ol class="quote-progress" aria-label="Quote progress" hidden><li>Route</li><li>Vehicle</li><li>Transport</li><li>Contact</li></ol>
+      <p id="quote-status" class="small muted" role="status" hidden></p>
+      <fieldset data-step>
+        <legend>Where is it going?</legend>
+        <div class="fields two">
+  <div class="field"><label for="pickup">Pickup ZIP</label><input id="pickup" name="pickup_zip" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" title="Enter a 5-digit ZIP or ZIP+4" maxlength="10" placeholder="12345" required></div>
+  <div class="field"><label for="delivery">Delivery ZIP</label><input id="delivery" name="delivery_zip" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" title="Enter a 5-digit ZIP or ZIP+4" maxlength="10" placeholder="12345" required></div>
+</div>
+      </fieldset>
+      <fieldset data-step>
+        <legend>Your vehicle</legend>
+        <div class="fields vehicle-fields">
+          <div class="field"><label for="car-year">Year</label><input id="car-year" name="car_year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="2022" required></div>
+          <div class="field"><label for="car-make">Make</label><input id="car-make" name="car_make" placeholder="BMW" required></div>
+          <div class="field"><label for="car-model">Model</label><input id="car-model" name="car_model" placeholder="M3" required></div>
         </div>
-        <div class="col-12 col-md-4">
-          <div class="card shadow-sm h-100">
-            <div class="card-body">
-              <h3 class="fw-semibold fs-5">Transparent Pricing</h3>
-              <p class="mb-0">No hidden fees, clear transport options, and direct communication.</p>
-            </div>
-          </div>
+      </fieldset>
+      <fieldset data-step>
+        <legend>Transport type</legend>
+        <div class="transport-options">
+          <label><input type="radio" name="transport_type" value="Enclosed" required><span><strong>Enclosed</strong><small>Extra protection for exotic, luxury and classic cars.</small></span></label>
+          <label><input type="radio" name="transport_type" value="Open"><span><strong>Open</strong><small>A cost-effective option for everyday vehicles.</small></span></label>
+          <label><input type="radio" name="transport_type" value="Unsure"><span><strong>Unsure</strong><small>Ask us which option fits your vehicle.</small></span></label>
         </div>
-        <div class="col-12 col-md-4">
-          <div class="card shadow-sm h-100">
-            <div class="card-body">
-              <h3 class="fw-semibold fs-5">Scheduled Pickup</h3>
-              <p class="mb-0">Once approved, we coordinate pickup and delivery around your timeline.</p>
-            </div>
-          </div>
+      </fieldset>
+      <fieldset data-step>
+        <legend>Where should we send your quote?</legend>
+        <div class="fields two">
+          <div class="field"><label for="quote-name">Name</label><input id="quote-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="quote-email">Email</label><input id="quote-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="quote-phone">Phone</label><input id="quote-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" required></div>
         </div>
+        <div class="field"><label for="quote-message">Shipment notes (optional)</label><textarea id="quote-message" name="message" rows="4" placeholder="Timing, vehicle condition or pickup instructions"></textarea></div>
+        <p class="small muted">We use these details to respond to your request. See our <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-of-service.html">Terms of Service</a>.</p>
+      </fieldset>
+      <div class="btn-row form-actions">
+        <button type="button" class="btn btn-outline" id="quote-back" hidden>Back</button>
+        <button type="button" class="btn btn-gold" id="quote-next" hidden>Continue &rarr;</button>
+        <button type="submit" class="btn btn-gold" id="quote-submit">Request my quote</button>
+      </div>
+    </form>
+    <aside class="card card-camo quote-summary" id="quote-summary" hidden>
+      <h2>Your shipment</h2>
+      <dl>
+        <div><dt>Route</dt><dd data-summary="route">Pending</dd></div>
+        <div><dt>Vehicle</dt><dd data-summary="vehicle">Pending</dd></div>
+        <div><dt>Transport</dt><dd data-summary="transport">Pending</dd></div>
+      </dl>
+      <p>Have a question? Call <a href="tel:+18477730062">(847) 773-0062</a>.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="wordmark" href="index.html" aria-label="Auto Fury LLC home"><span>AUTO FURY</span><small>LLC</small></a>
+        <p>Nationwide vehicle transport for exotic, classic and everyday cars.</p>
+      </div>
+      <div>
+        <h2>Transport</h2>
+        <a href="services.html#enclosed">Enclosed transport</a>
+        <a href="services.html#open">Open transport</a>
+        <a href="gallery.html">Transport gallery</a>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <a href="tel:+18477730062">(847) 773-0062</a>
+        <a href="mailto:quotes@autofuryllc.com">quotes@autofuryllc.com</a>
+        <a href="https://www.instagram.com/autofuryllc/">Instagram</a>
       </div>
     </div>
-  </section>
-
-  <section class="cta-strip text-center py-4">
-    <div class="container">
-      <h3 class="mb-3 fw-semibold">Ready to ship your vehicle?</h3>
-      <a href="contact.html" class="btn btn-light btn-lg">Get a Free Quote</a>
+    <div class="footer-legal">
+      <span>&copy; 2026 Auto Fury LLC</span>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
     </div>
-  </section>
-</main>
-
-<footer class="bg-dark text-white pt-5 pb-4">
-  <div class="container text-center">
-    <div class="footer-links mb-3">
-      <a href="privacy-policy.html" class="text-white">Privacy Policy</a>
-      <a href="terms-of-service.html" class="text-white">Terms of Service</a>
-    </div>
-    <hr class="border-secondary">
-    <p class="mb-2">&copy; 2026 Auto Fury LLC - All rights reserved</p>
-    <a href="https://www.instagram.com/autofuryllc/" target="_blank" rel="noopener" class="text-white text-decoration-none">
-      <i class="bi bi-instagram"></i> Follow us on Instagram
-    </a>
   </div>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script defer src="site.js"></script>
 </body>
 </html>
